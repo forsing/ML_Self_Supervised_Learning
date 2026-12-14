@@ -3733,9 +3733,9 @@ def main():
     # ==================================================================
 
     FILES = (
-        Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99.csv"),
-        Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_2990.csv"),
-        Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_plus_1746.csv"),
+        Path("/data/loto7_4736_k99.csv"),
+        Path("/data/loto7_4736_k99_loto_2990.csv"),
+        Path("/data/loto7_4736_k99_loto_plus_1746.csv"),
     )
 
     print("=" * 66)
@@ -3840,17 +3840,17 @@ Mixture Distribution | Exact Branch and Bound MAP
 loto7_4736_k99.csv
 VALIDACIJA | NLL 16.54501756
 TEST       | NLL 16.54727965
-NEXT       | 08 09 23 26 29 34 38
+NEXT       | 08 x 23 y 29 z 38
 
 loto7_4736_k99_loto_2990.csv
 VALIDACIJA | NLL 16.54811265
 TEST       | NLL 16.54859799
-NEXT       | 03 08 22 23 25 26 34
+NEXT       | 03 x 22 y 25 z 34
 
 loto7_4736_k99_loto_plus_1746.csv
 VALIDACIJA | NLL 16.54098641
 TEST       | NLL 16.55419039
-NEXT       | 02 05 13 18 25 30 31
+NEXT       | 02 x 13 y 25 z 31
 
 ==================================================================
 """
